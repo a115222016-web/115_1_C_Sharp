@@ -1,0 +1,851 @@
+﻿30 matches found: 
+<match path=C:\Users\m303\Desktop\115_1_C_Sharp\README.md>
+    File: `README.md`
+```markdown
+# 115_1_C_Sharp
+
+程式邏輯與ai協作基礎
+
+```
+</match>
+<match path=C:\Users\m303\Desktop\115_1_C_Sharp\README.md>
+    File: `README.md`
+```markdown
+# 115_1_C_Sharp
+
+程式邏輯與ai協作基礎
+
+```
+</match>
+<match path=C:\Users\m303\Desktop\115_1_C_Sharp\115_10_08\Turtorial2_5\Turtorial2_5\Properties\AssemblyInfo.cs>
+    File: `115_10_08/Turtorial2_5/Turtorial2_5/Properties/AssemblyInfo.cs`
+```c#
+/*...*/using System.Reflection;
+using System.Runtime.CompilerServices;
+using System.Runtime.InteropServices;
+
+// 組件的一般資訊是由下列的屬性集控制。
+// 變更這些屬性的值即可修改組件的相關
+// 資訊。
+[assembly: AssemblyTitle("Turtorial2_5")]
+[assembly: AssemblyDescription("")]
+[assembly: AssemblyConfiguration("")]
+[assembly: AssemblyCompany("")]
+[assembly: AssemblyProduct("Turtorial2_5")]
+[assembly: AssemblyCopyright("Copyright ©  2026")]
+[assembly: AssemblyTrademark("")]
+[assembly: AssemblyCulture("")]
+
+// 將 ComVisible 設為 false 可對 COM 元件隱藏
+// 組件中的類型。若必須從 COM 存取此組件中的類型，
+// 的類型，請在該類型上將 ComVisible 屬性設定為 true。
+[assembly: ComVisible(false)]
+/*...*/
+```
+</match>
+<match path=C:\Users\m303\Desktop\115_1_C_Sharp\115_1_C_Sharp_Tutorial-main\Chapter 05\Tutorial 5-7\Total Sales\Total Sales\Form1.cs>
+    File: `115_1_C_Sharp_Tutorial-main/Chapter 05/Tutorial 5-7/Total Sales/Total Sales/Form1.cs`
+```c#
+/*...*/using System;
+using System.Collections.Generic;
+using System.ComponentModel;
+using System.Data;
+using System.Drawing;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+using System.Windows.Forms;
+using System.IO;
+
+namespace Total_Sales
+{
+    public partial class Form1 : Form
+    {
+        public Form1()
+        {
+            InitializeComponent();
+        }
+
+        private void calculateButton_Click(object sender, EventArgs e)
+        {
+            // 計算按鈕點擊事件處理
+        }
+
+        private void exitButton_Click(object sender, EventArgs e)
+        {
+            // 關閉表單
+            this.Close();
+        }
+    }
+}
+
+```
+</match>
+<match path=C:\Users\m303\Desktop\115_1_C_Sharp\115_10_08\Tutorial2_4\Tutorial2_4\Properties\AssemblyInfo.cs>
+    File: `115_10_08/Tutorial2_4/Tutorial2_4/Properties/AssemblyInfo.cs`
+```c#
+/*...*/using System.Reflection;
+using System.Runtime.CompilerServices;
+using System.Runtime.InteropServices;
+
+// 組件的一般資訊是由下列的屬性集控制。
+// 變更這些屬性的值即可修改組件的相關
+// 資訊。
+[assembly: AssemblyTitle("Tutorial2_4")]
+[assembly: AssemblyDescription("")]
+[assembly: AssemblyConfiguration("")]
+[assembly: AssemblyCompany("")]
+[assembly: AssemblyProduct("Tutorial2_4")]
+[assembly: AssemblyCopyright("Copyright ©  2026")]
+[assembly: AssemblyTrademark("")]
+[assembly: AssemblyCulture("")]
+
+// 將 ComVisible 設為 false 可對 COM 元件隱藏
+// 組件中的類型。若必須從 COM 存取此組件中的類型，
+// 的類型，請在該類型上將 ComVisible 屬性設定為 true。
+[assembly: ComVisible(false)]
+/*...*/
+```
+</match>
+<match path=C:\Users\m303\Desktop\115_1_C_Sharp\115_10_08\Tutorial2_4\Tutorial2_4\Turtorial2_5\Turtorial2_5\Properties\AssemblyInfo.cs>
+    // Lines 18 to 33
+</match>
+<match path=C:\Users\m303\Desktop\115_1_C_Sharp\115_1_C_Sharp_Tutorial-main\Chapter3\Tutorial 3-1\Birth Date String\Birth Date String\Properties\AssemblyInfo.cs>
+    File: `115_1_C_Sharp_Tutorial-main/Chapter3/Tutorial 3-1/Birth Date String/Birth Date String/Properties/AssemblyInfo.cs`
+```c#
+/*...*/using System.Reflection;
+using System.Runtime.CompilerServices;
+using System.Runtime.InteropServices;
+
+// General Information about an assembly is controlled through the following 
+// set of attributes. Change these attribute values to modify the information
+// associated with an assembly.
+[assembly: AssemblyTitle("Birth Date String")]
+[assembly: AssemblyDescription("")]
+[assembly: AssemblyConfiguration("")]
+[assembly: AssemblyCompany("Microsoft")]
+[assembly: AssemblyProduct("Birth Date String")]
+[assembly: AssemblyCopyright("Copyright © Microsoft 2010")]
+[assembly: AssemblyTrademark("")]
+[assembly: AssemblyCulture("")]
+
+// Setting ComVisible to false makes the types in this assembly not visible 
+// to COM components.  If you need to access a type in this assembly from 
+// COM, set the ComVisible attribute to true on that type.
+[assembly: ComVisible(false)]
+
+// The following GUID is for the ID of the typelib if this project is exposed to COM
+[assembly: Guid("d57bac98-29fc-48c5-96b4-1c310094bfb9")]
+/*...*/
+```
+</match>
+<match path=C:\Users\m303\Desktop\115_1_C_Sharp\115_1_C_Sharp_Tutorial-main\Chapter 05\Tutorial 5-6\South America\South America\Properties\AssemblyInfo.cs>
+    File: `115_1_C_Sharp_Tutorial-main/Chapter 05/Tutorial 5-6/South America/South America/Properties/AssemblyInfo.cs`
+```c#
+/*...*/using System.Reflection;
+using System.Runtime.CompilerServices;
+using System.Runtime.InteropServices;
+
+// General Information about an assembly is controlled through the following 
+// set of attributes. Change these attribute values to modify the information
+// associated with an assembly.
+[assembly: AssemblyTitle("South America")]
+[assembly: AssemblyDescription("")]
+[assembly: AssemblyConfiguration("")]
+[assembly: AssemblyCompany("Toshiba")]
+[assembly: AssemblyProduct("South America")]
+[assembly: AssemblyCopyright("Copyright © Toshiba 2010")]
+[assembly: AssemblyTrademark("")]
+[assembly: AssemblyCulture("")]
+
+// Setting ComVisible to false makes the types in this assembly not visible 
+// to COM components.  If you need to access a type in this assembly from 
+// COM, set the ComVisible attribute to true on that type.
+[assembly: ComVisible(false)]
+
+// The following GUID is for the ID of the typelib if this project is exposed to COM
+[assembly: Guid("a897ea1e-46df-40c3-b1e7-8655c0da8ee2")]
+/*...*/
+```
+</match>
+<match path=C:\Users\m303\Desktop\115_1_C_Sharp\115_1_C_Sharp_Tutorial-main\Chapter 05\Tutorial 5-6\South America\South America\Properties\AssemblyInfo.cs>
+    File: `115_1_C_Sharp_Tutorial-main/Chapter 05/Tutorial 5-6/South America/South America/Properties/AssemblyInfo.cs`
+```c#
+/*...*/using System.Reflection;
+using System.Runtime.CompilerServices;
+using System.Runtime.InteropServices;
+
+// General Information about an assembly is controlled through the following 
+// set of attributes. Change these attribute values to modify the information
+// associated with an assembly.
+[assembly: AssemblyTitle("South America")]
+[assembly: AssemblyDescription("")]
+[assembly: AssemblyConfiguration("")]
+[assembly: AssemblyCompany("Toshiba")]
+[assembly: AssemblyProduct("South America")]
+[assembly: AssemblyCopyright("Copyright © Toshiba 2010")]
+[assembly: AssemblyTrademark("")]
+[assembly: AssemblyCulture("")]
+
+// Setting ComVisible to false makes the types in this assembly not visible 
+// to COM components.  If you need to access a type in this assembly from 
+// COM, set the ComVisible attribute to true on that type.
+[assembly: ComVisible(false)]
+
+// The following GUID is for the ID of the typelib if this project is exposed to COM
+[assembly: Guid("a897ea1e-46df-40c3-b1e7-8655c0da8ee2")]
+/*...*/
+```
+</match>
+<match path=C:\Users\m303\Desktop\115_1_C_Sharp\115_1_C_Sharp_Tutorial-main\Chapter 4\Tutorial 4-3\Loan Qualifier\Properties\AssemblyInfo.cs>
+    File: `115_1_C_Sharp_Tutorial-main/Chapter 4/Tutorial 4-3/Loan Qualifier/Properties/AssemblyInfo.cs`
+```c#
+/*...*/using System.Reflection;
+using System.Runtime.CompilerServices;
+using System.Runtime.InteropServices;
+
+// General Information about an assembly is controlled through the following 
+// set of attributes. Change these attribute values to modify the information
+// associated with an assembly.
+[assembly: AssemblyTitle("Loan Qualifier")]
+[assembly: AssemblyDescription("")]
+[assembly: AssemblyConfiguration("")]
+[assembly: AssemblyCompany("Microsoft")]
+[assembly: AssemblyProduct("Loan Qualifier")]
+[assembly: AssemblyCopyright("Copyright © Microsoft 2010")]
+[assembly: AssemblyTrademark("")]
+[assembly: AssemblyCulture("")]
+
+// Setting ComVisible to false makes the types in this assembly not visible 
+// to COM components.  If you need to access a type in this assembly from 
+// COM, set the ComVisible attribute to true on that type.
+[assembly: ComVisible(false)]
+
+// The following GUID is for the ID of the typelib if this project is exposed to COM
+[assembly: Guid("19525a52-54f9-4593-91c7-05a349eeb9f0")]
+/*...*/
+```
+</match>
+<match path=C:\Users\m303\Desktop\115_1_C_Sharp\115_1_C_Sharp_Tutorial-main\Chapter 4\Tutorial 4-3\Loan Qualifier\Properties\AssemblyInfo.cs>
+    File: `115_1_C_Sharp_Tutorial-main/Chapter 4/Tutorial 4-3/Loan Qualifier/Properties/AssemblyInfo.cs`
+```c#
+/*...*/using System.Reflection;
+using System.Runtime.CompilerServices;
+using System.Runtime.InteropServices;
+
+// General Information about an assembly is controlled through the following 
+// set of attributes. Change these attribute values to modify the information
+// associated with an assembly.
+[assembly: AssemblyTitle("Loan Qualifier")]
+[assembly: AssemblyDescription("")]
+[assembly: AssemblyConfiguration("")]
+[assembly: AssemblyCompany("Microsoft")]
+[assembly: AssemblyProduct("Loan Qualifier")]
+[assembly: AssemblyCopyright("Copyright © Microsoft 2010")]
+[assembly: AssemblyTrademark("")]
+[assembly: AssemblyCulture("")]
+
+// Setting ComVisible to false makes the types in this assembly not visible 
+// to COM components.  If you need to access a type in this assembly from 
+// COM, set the ComVisible attribute to true on that type.
+[assembly: ComVisible(false)]
+
+// The following GUID is for the ID of the typelib if this project is exposed to COM
+[assembly: Guid("19525a52-54f9-4593-91c7-05a349eeb9f0")]
+/*...*/
+```
+</match>
+<match path=C:\Users\m303\Desktop\115_1_C_Sharp\115_1_C_Sharp_Tutorial-main\Chapter 05\Tutorial 5-5\Friend File\Friend File\Form1.cs>
+    File: `115_1_C_Sharp_Tutorial-main/Chapter 05/Tutorial 5-5/Friend File/Friend File/Form1.cs`
+```c#
+/*...*/using System;
+using System.Collections.Generic;
+using System.ComponentModel;
+using System.Data;
+using System.Drawing;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+using System.Windows.Forms;
+using System.IO;
+
+namespace Friend_File
+{
+    public partial class Form1 : Form
+    {
+        public Form1()
+        {
+            InitializeComponent();
+        }
+
+        private void writeNameButton_Click(object sender, EventArgs e)
+        {
+            // 這裡是寫入名字的按鈕點擊事件處理程式
+        }
+
+        private void exitButton_Click(object sender, EventArgs e)
+        {
+            // 關閉表單
+            this.Close();
+        }
+    }
+}
+
+```
+</match>
+<match path=C:\Users\m303\Desktop\115_1_C_Sharp\115_10_08\Tutorial2_4\Tutorial2_4\Form1.cs>
+    File: `115_10_08/Tutorial2_4/Tutorial2_4/Form1.cs`
+```c#
+/*...*/using System;
+using System.Collections.Generic;
+using System.ComponentModel;
+using System.Data;
+using System.Drawing;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+using System.Windows.Forms;
+
+namespace Tutorial2_4
+{
+    public partial class Form1 : Form
+    {
+        public Form1()
+        {
+            InitializeComponent();
+        }
+
+        private void label1_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void finlandPictureBox_Click(object sender, EventArgs e)
+        {
+            councry.Text = "芬蘭";
+        }
+
+        private void francepictureBox_Click(object sender, EventArgs e)
+        {
+            councry.Text = "法國";
+        }
+
+        private void germanpictureBox_Click(object sender, EventArgs e)
+        {
+            councry.Text = "德國";
+        }
+    }
+}
+
+```
+</match>
+<match path=C:\Users\m303\Desktop\115_1_C_Sharp\115_10_08\Tutorial2_4\Tutorial2_4\Form1.cs>
+    File: `115_10_08/Tutorial2_4/Tutorial2_4/Form1.cs`
+```c#
+/*...*/using System;
+using System.Collections.Generic;
+using System.ComponentModel;
+using System.Data;
+using System.Drawing;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+using System.Windows.Forms;
+
+namespace Tutorial2_4
+{
+    public partial class Form1 : Form
+    {
+        public Form1()
+        {
+            InitializeComponent();
+        }
+
+        private void label1_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void finlandPictureBox_Click(object sender, EventArgs e)
+        {
+            councry.Text = "芬蘭";
+        }
+
+        private void francepictureBox_Click(object sender, EventArgs e)
+        {
+            councry.Text = "法國";
+        }
+
+        private void germanpictureBox_Click(object sender, EventArgs e)
+        {
+            councry.Text = "德國";
+        }
+    }
+}
+
+```
+</match>
+<match path=C:\Users\m303\Desktop\115_1_C_Sharp\115_10_29\Tutorial 4-1\Test Score Average\Form1.cs>
+    File: `115_10_29/Tutorial 4-1/Test Score Average/Form1.cs`
+```c#
+/*...*/using System;
+using System.Collections.Generic;
+using System.ComponentModel;
+using System.Data;
+using System.Drawing;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+using System.Windows.Forms;
+
+namespace Test_Score_Average
+{
+    /*...*/
+}
+
+```
+</match>
+<match path=C:\Users\m303\Desktop\115_1_C_Sharp\115_10_29\Tutorial 4-1\Test Score Average\Form1.cs>
+    // Lines 59 to 76
+</match>
+<match path=C:\Users\m303\Desktop\115_1_C_Sharp\115_10_29\Tutorial 4-1\Test Score Average\Properties\AssemblyInfo.cs>
+    // Lines 27 to 36
+</match>
+<match path=C:\Users\m303\Desktop\115_1_C_Sharp\115_10_29\Tutorial 4-1\Test Score Average\Properties\AssemblyInfo.cs>
+    File: `115_10_29/Tutorial 4-1/Test Score Average/Properties/AssemblyInfo.cs`
+```c#
+/*...*/using System.Reflection;
+using System.Runtime.CompilerServices;
+using System.Runtime.InteropServices;
+
+// General Information about an assembly is controlled through the following 
+// set of attributes. Change these attribute values to modify the information
+// associated with an assembly.
+[assembly: AssemblyTitle("Test Score Average")]
+[assembly: AssemblyDescription("")]
+[assembly: AssemblyConfiguration("")]
+[assembly: AssemblyCompany("Toshiba")]
+[assembly: AssemblyProduct("Test Score Average")]
+[assembly: AssemblyCopyright("Copyright © Toshiba 2010")]
+[assembly: AssemblyTrademark("")]
+[assembly: AssemblyCulture("")]
+
+// Setting ComVisible to false makes the types in this assembly not visible 
+// to COM components.  If you need to access a type in this assembly from 
+// COM, set the ComVisible attribute to true on that type.
+[assembly: ComVisible(false)]
+
+// The following GUID is for the ID of the typelib if this project is exposed to COM
+[assembly: Guid("c9348083-8561-4b1d-b6bd-884555187a4c")]
+
+// Version information for an assembly consists of the following four values:
+//
+//      Major Version
+/*...*/
+```
+</match>
+<match path=C:\Users\m303\Desktop\115_1_C_Sharp\115_1_C_Sharp_Tutorial-main\Chapter 4\Tutorial 4-3\Loan Qualifier\Form1.cs>
+    File: `115_1_C_Sharp_Tutorial-main/Chapter 4/Tutorial 4-3/Loan Qualifier/Form1.cs`
+```c#
+/*...*/using System;
+using System.Collections.Generic;
+using System.ComponentModel;
+using System.Data;
+using System.Drawing;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+using System.Windows.Forms;
+
+namespace Loan_Qualifier
+{
+    public partial class Form1 : Form
+    {
+        public Form1()
+        {
+            InitializeComponent();
+        }
+
+        private void checkButton_Click(object sender, EventArgs e)
+        {
+            
+        }
+
+        private void clearButton_Click(object sender, EventArgs e)
+        {
+            // Clear the TextBoxes and the decisionLabel.
+            salaryTextBox.Text = "";
+            yearsTextBox.Text = "";
+            decisionLabel.Text = "";
+
+            // Reset the focus.
+            salaryTextBox.Focus();
+        }
+
+        private void exitButton_Click(object sender, EventArgs e)
+        {
+            // Close the form.
+            this.Close();
+        }
+    }
+}
+
+```
+</match>
+<match path=C:\Users\m303\Desktop\115_1_C_Sharp\115_1_C_Sharp_Tutorial-main\Chapter 4\Tutorial 4-3\Loan Qualifier\Form1.cs>
+    File: `115_1_C_Sharp_Tutorial-main/Chapter 4/Tutorial 4-3/Loan Qualifier/Form1.cs`
+```c#
+/*...*/using System;
+using System.Collections.Generic;
+using System.ComponentModel;
+using System.Data;
+using System.Drawing;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+using System.Windows.Forms;
+
+namespace Loan_Qualifier
+{
+    public partial class Form1 : Form
+    {
+        public Form1()
+        {
+            InitializeComponent();
+        }
+
+        private void checkButton_Click(object sender, EventArgs e)
+        {
+            
+        }
+
+        private void clearButton_Click(object sender, EventArgs e)
+        {
+            // Clear the TextBoxes and the decisionLabel.
+            salaryTextBox.Text = "";
+            yearsTextBox.Text = "";
+            decisionLabel.Text = "";
+
+            // Reset the focus.
+            salaryTextBox.Focus();
+        }
+
+        private void exitButton_Click(object sender, EventArgs e)
+        {
+            // Close the form.
+            this.Close();
+        }
+    }
+}
+
+```
+</match>
+<match path=C:\Users\m303\Desktop\115_1_C_Sharp\115_1_C_Sharp_Tutorial-main\Chapter3\Tutorial 3-4\Test Average\Test Average\Form1.cs>
+    File: `115_1_C_Sharp_Tutorial-main/Chapter3/Tutorial 3-4/Test Average/Test Average/Form1.cs`
+```c#
+/*...*/using System;
+using System.Collections.Generic;
+using System.ComponentModel;
+using System.Data;
+using System.Drawing;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+using System.Windows.Forms;
+
+namespace Test_Average
+{
+    public partial class Form1 : Form
+    {
+        public Form1()
+        {
+            InitializeComponent();
+        }
+
+        private void calculateButton_Click(object sender, EventArgs e)
+        {
+            
+        }
+
+        private void clearButton_Click(object sender, EventArgs e)
+        {
+            // Clear the input and output controls.
+            test1TextBox.Text = "";
+            test2TextBox.Text = "";
+            test3TextBox.Text = "";
+            averageLabel.Text = "";
+        }
+
+        private void exitButton_Click(object sender, EventArgs e)
+        {
+            // Close the form.
+            this.Close();
+        }
+    }
+}
+
+```
+</match>
+<match path=C:\Users\m303\Desktop\115_1_C_Sharp\115_1_C_Sharp_Tutorial-main\Chapter 05\Tutorial 5-1\Ending Balance\Ending Balance\Form1.cs>
+    File: `115_1_C_Sharp_Tutorial-main/Chapter 05/Tutorial 5-1/Ending Balance/Ending Balance/Form1.cs`
+```c#
+/*...*/using System;
+using System.Collections.Generic;
+using System.ComponentModel;
+using System.Data;
+using System.Drawing;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+using System.Windows.Forms;
+
+namespace Ending_Balance
+{
+    public partial class Form1 : Form
+    {
+        public Form1()
+        {
+            InitializeComponent();
+        }
+
+        private void calculateButton_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void clearButton_Click(object sender, EventArgs e)
+        {
+            // 清除 TextBoxes 和 endingBalanceLabel 控制項的內容。
+            startingBalTextBox.Text = "";
+            monthsTextBox.Text = "";
+            endingBalanceLabel.Text = "";
+
+            // 重設焦點。
+            startingBalTextBox.Focus();
+        }
+
+        private void exitButton_Click(object sender, EventArgs e)
+        {
+            // 關閉表單。
+            this.Close();
+        }
+    }
+}
+
+```
+</match>
+<match path=C:\Users\m303\Desktop\115_1_C_Sharp\115_10_08\Turtorial2_5\Turtorial2_5\Form1.cs>
+    File: `115_10_08/Turtorial2_5/Turtorial2_5/Form1.cs`
+```c#
+/*...*/using System;
+using System.Collections.Generic;
+using System.ComponentModel;
+using System.Data;
+using System.Drawing;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+using System.Windows.Forms;
+
+namespace Turtorial2_5
+{
+    public partial class Form1 : Form
+    {
+        public Form1()
+        {
+            InitializeComponent();
+        }
+
+        private void pictureBox1_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void button2_Click(object sender, EventArgs e)
+        {
+            cardFacePictureBox.Visible = false;
+            cardsBackPictureBox.Visible = true;
+        }
+
+        private void cardFacePicture_Click(object sender, EventArgs e)
+        {
+            cardFacePictureBox.Visible = false;
+            cardsBackPictureBox.Visible = true;
+        }
+    }
+}
+
+```
+</match>
+<match path=C:\Users\m303\Desktop\115_1_C_Sharp\115_1_C_Sharp_Tutorial-main\Chapter 05\Tutorial 5-6\South America\South America\Form1.cs>
+    File: `115_1_C_Sharp_Tutorial-main/Chapter 05/Tutorial 5-6/South America/South America/Form1.cs`
+```c#
+/*...*/using System;
+using System.Collections.Generic;
+using System.ComponentModel;
+using System.Data;
+using System.Drawing;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+using System.Windows.Forms;
+using System.IO;
+
+namespace South_America
+{
+    public partial class Form1 : Form
+    {
+        public Form1()
+        {
+            InitializeComponent();
+        }
+
+        private void getCountriesButton_Click(object sender, EventArgs e)
+        {
+            // 這裡是取得國家按鈕的點擊事件處理程式。
+        }
+
+        private void exitButton_Click(object sender, EventArgs e)
+        {
+            // 關閉表單。
+            this.Close();
+        }
+    }
+}
+
+```
+</match>
+<match path=C:\Users\m303\Desktop\115_1_C_Sharp\115_1_C_Sharp_Tutorial-main\Chapter 05\Tutorial 5-6\South America\South America\Form1.cs>
+    File: `115_1_C_Sharp_Tutorial-main/Chapter 05/Tutorial 5-6/South America/South America/Form1.cs`
+```c#
+/*...*/using System;
+using System.Collections.Generic;
+using System.ComponentModel;
+using System.Data;
+using System.Drawing;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+using System.Windows.Forms;
+using System.IO;
+
+namespace South_America
+{
+    public partial class Form1 : Form
+    {
+        public Form1()
+        {
+            InitializeComponent();
+        }
+
+        private void getCountriesButton_Click(object sender, EventArgs e)
+        {
+            // 這裡是取得國家按鈕的點擊事件處理程式。
+        }
+
+        private void exitButton_Click(object sender, EventArgs e)
+        {
+            // 關閉表單。
+            this.Close();
+        }
+    }
+}
+
+```
+</match>
+<match path=C:\Users\m303\Desktop\115_1_C_Sharp\115_10_29\Tutorial 4-1\Test Score Average\obj\x86\Debug\Test Score Average.csproj.FileListAbsolute.txt>
+    File: `115_10_29/Tutorial 4-1/Test Score Average/obj/x86/Debug/Test Score Average.csproj.FileListAbsolute.txt`
+```text
+C:\Users\Tony\Documents\Books\C#\Completed Tutorials\Chapter 04\Tutorial 4-1\Test Score Average\Test Score Average\bin\Debug\Test Score Average.exe
+C:\Users\Tony\Documents\Books\C#\Completed Tutorials\Chapter 04\Tutorial 4-1\Test Score Average\Test Score Average\bin\Debug\Test Score Average.pdb
+C:\Users\Tony\Documents\Books\C#\Completed Tutorials\Chapter 04\Tutorial 4-1\Test Score Average\Test Score Average\obj\x86\Debug\ResolveAssemblyReference.cache
+C:\Users\Tony\Documents\Books\C#\Completed Tutorials\Chapter 04\Tutorial 4-1\Test Score Average\Test Score Average\obj\x86\Debug\Test_Score_Average.Form1.resources
+C:\Users\Tony\Documents\Books\C#\Completed Tutorials\Chapter 04\Tutorial 4-1\Test Score Average\Test Score Average\obj\x86\Debug\Test_Score_Average.Properties.Resources.resources
+...
+```
+</match>
+<match path=C:\Users\m303\Desktop\115_1_C_Sharp\115_10_29\Tutorial 4-1\Test Score Average\obj\x86\Debug\Test Score Average.csproj.FileListAbsolute.txt>
+    // Lines 34 to 36
+</match>
+<match path=C:\Users\m303\Desktop\115_1_C_Sharp\115_09_24\tutorial_2_2\tutorial_2_2\Properties\AssemblyInfo.cs>
+    // Lines 21 to 35
+</match>
+<match path=C:\Users\m303\Desktop\115_1_C_Sharp\115_1_C_Sharp_Tutorial-main\Chapter 05\Tutorial 5-3\Speed Converter\Speed Converter\Form1.cs>
+    File: `115_1_C_Sharp_Tutorial-main/Chapter 05/Tutorial 5-3/Speed Converter/Speed Converter/Form1.cs`
+```c#
+/*...*/using System;
+using System.Collections.Generic;
+using System.ComponentModel;
+using System.Data;
+using System.Drawing;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+using System.Windows.Forms;
+
+namespace Speed_Converter
+{
+    public partial class Form1 : Form
+    {
+        public Form1()
+        {
+            InitializeComponent();
+        }
+
+        private void displayButton_Click(object sender, EventArgs e)
+        {
+            // 常數
+            const int START_SPEED = 60;
+            const int END_SPEED = 130;
+            const int INTERVAL = 10;
+            const double CONVERSION_FACTOR = 0.6214;
+
+
+        }
+
+        private void exitButton_Click(object sender, EventArgs e)
+        {
+            // 關閉表單
+            this.Close();
+        }
+    }
+}
+```
+</match>
+<match path=C:\Users\m303\Desktop\115_1_C_Sharp\115_1_C_Sharp_Tutorial-main\Chapter 05\Tutorial 5-8\Coin Toss\Coin Toss\Form1.cs>
+    File: `115_1_C_Sharp_Tutorial-main/Chapter 05/Tutorial 5-8/Coin Toss/Coin Toss/Form1.cs`
+```c#
+/*...*/using System;
+using System.Collections.Generic;
+using System.ComponentModel;
+using System.Data;
+using System.Drawing;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+using System.Windows.Forms;
+
+namespace Coin_Toss
+{
+    public partial class Form1 : Form
+    {
+        public Form1()
+        {
+            InitializeComponent();
+        }
+
+        private void tossButton_Click(object sender, EventArgs e)
+        {
+            
+        }
+
+        private void exitButton_Click(object sender, EventArgs e)
+        {
+            // Close the form.
+            this.Close();
+        }
+    }
+}
+
+```
+</match>
